@@ -1,1 +1,2 @@
 this is a sample file for the Git lab task.
+File name corrected successfully
